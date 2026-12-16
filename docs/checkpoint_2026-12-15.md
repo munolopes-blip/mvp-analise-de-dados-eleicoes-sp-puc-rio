@@ -2,7 +2,7 @@
 
 Notebook: https://colab.research.google.com/drive/1uemNvfJeEQYpPKQGWmifbYei1SyuOOHa
 
-Seções 1 e 2 preenchidas segundo o aluno; 3.1–3.7 executadas com resultados compartilhados. Python 3.13.18; pandas 2.2.3; numpy 2.4.6; matplotlib 3.10.0; seaborn 0.13.2; plotly 5.24.1; requests 2.34.2.
+Seções 1 e 2 preenchidas; 3.1–3.7 executadas e resultados registrados. Python 3.13.18; pandas 2.2.3; numpy 2.4.6; matplotlib 3.10.0; seaborn 0.13.2; plotly 5.24.1; requests 2.34.2.
 
 | Indicador | 2022 | 2026 |
 |---|---:|---:|
