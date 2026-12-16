@@ -12,4 +12,7 @@
 
 **Premissas:** `ELEITO POR QP` e `ELEITO POR MÉDIA` são eleitos; suplentes não são eleitos diretamente; `#NULO` indica resultado indeterminado e deve ser tratado à parte. O cruzamento por CPF é hipótese técnica, a validar quanto à disponibilidade, unicidade e privacidade. Não interpretar alterações declaratórias como evidência de motivação.
 
-O notebook é o relatório acadêmico principal. As interpretações e conclusões deverão ser revisadas e redigidas pelo aluno. A declaração de uso de IA será incluída no final do notebook.
+O notebook é o relatório acadêmico principal. As interpretações e conclusões serão revisadas antes da entrega. A declaração de uso de IA será incluída no final do notebook.
+
+## Preparação concluída
+Filtros aplicados sequencialmente, com registro de exclusões. Consolidação vertical com `pd.concat`, sem deduplicação ou imputação. Parâmetros numéricos convertidos com `str()` para compatibilidade com a leitura textual. Consulte [decisões metodológicas](decisoes_metodologicas.md).
