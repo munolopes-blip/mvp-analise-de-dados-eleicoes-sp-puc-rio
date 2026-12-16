@@ -23,5 +23,8 @@ Portal de Dados Abertos do Tribunal Superior Eleitoral (TSE), arquivos `consulta
 - Análise descritiva, sem treinamento de modelos.
 - Preservação de dados originais, rastreabilidade dos tratamentos e validação antes/depois.
 - Identificadores pessoais não devem ser publicados no GitHub.
-- Interpretações e conclusões devem ser elaboradas e revisadas pelo aluno.
+- Interpretações e conclusões serão revisadas antes da entrega.
 - A declaração de uso de IA será incluída ao final do notebook, na entrega.
+
+## Progresso — 16/12/2026
+Seção 3 concluída: 3.490 registros de candidaturas (2.059 em 2022 e 1.431 em 2026), 51 atributos e 14/14 testes de consolidação aprovados. Próxima etapa: análise exploratória. Consulte [Checkpoint 07](docs/checkpoint_2026-12-16.md) e [decisões metodológicas](docs/decisoes_metodologicas.md).
