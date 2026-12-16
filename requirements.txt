@@ -1,0 +1,7 @@
+# Bibliotecas principais (versões efetivas serão registradas pelo notebook no Colab)
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+requests
