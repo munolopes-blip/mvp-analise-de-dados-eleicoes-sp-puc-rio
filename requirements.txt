@@ -1,0 +1,8 @@
+# Versões registradas na seção 3.1 do notebook (Python 3.13.18, Google Colab).
+# Referência do ambiente observado; não é um lockfile de dependências transitivas.
+pandas==2.2.3
+numpy==2.4.6
+matplotlib==3.10.0
+seaborn==0.13.2
+plotly==5.24.1
+requests==2.34.2

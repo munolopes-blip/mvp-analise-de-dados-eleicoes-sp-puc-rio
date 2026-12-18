@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados individuais, artefatos locais e documentação interna do MVP
+/data/raw/
+/data/processed/
+/data/metadata/
+/figuras_privadas/
+/docs/
+/CHECKPOINT*.md
+/AUDITORIA_FINAL_MVP*.md
+/ARQUIVO_PRIVADO_*.md
+*.zip.part
